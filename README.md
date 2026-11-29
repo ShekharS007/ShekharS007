@@ -26,7 +26,7 @@ Built to help chemical businesses understand markets, track competitors, identif
 - AI-powered Research and Reporting
 - Automated Industry News Intelligence
 
-🌐 **Website:** [molivex.in](https://www.molivex.in/) /n
+🌐 **Website:** [molivex.in](https://www.molivex.in/)
 💻 **Application:** [app.molivex.in](https://app.molivex.in/)
 
 ---
